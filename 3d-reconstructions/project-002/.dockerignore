@@ -1,0 +1,15 @@
+**
+!Dockerfile
+!.dockerignore
+!package.json
+!package-lock.json
+!index.html
+!vite.config.js
+!src/
+!src/**
+!public/
+!public/**
+!licenses/
+!licenses/**
+!docker/
+!docker/nginx.conf

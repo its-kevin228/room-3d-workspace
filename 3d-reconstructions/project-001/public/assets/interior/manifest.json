@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 2,
+  "title": "Cuisine · marbre & lumière",
+  "sourceImage": "/assets/reference.jpg",
+  "sourceImageSize": [
+    1205,
+    860
+  ],
+  "sourceAspect": 1.4011627906976745,
+  "sourceKind": "photo",
+  "model": "/assets/interior/room-runtime.glb",
+  "portableModel": "/assets/interior/room-portable.glb",
+  "blender": "/assets/interior/room-master.blend",
+  "environment": "/assets/interior/room-environment.exr",
+  "background": null,
+  "backgroundIntensity": 1,
+  "camera": {
+    "position": [
+      0.0,
+      1.2599999904632568,
+      3.6500000953674316
+    ],
+    "target": [
+      0.0,
+      1.3068723678588867,
+      -2.34981632232666
+    ],
+    "fov": 46.362745019409964
+  },
+  "roomBounds": {
+    "min": [
+      -2.4,
+      0,
+      -2.8
+    ],
+    "max": [
+      2.4,
+      2.72,
+      4.2
+    ]
+  },
+  "lighting": {
+    "model": "ambient-bake+shadowed-sun-v1",
+    "sun": {
+      "position": [
+        -6.0,
+        8.0,
+        2.0
+      ],
+      "target": [
+        -0.25304174423217773,
+        0.3373899459838867,
+        -0.8734781742095947
+      ],
+      "color": [
+        1.0,
+        0.9599999785423279,
+        0.8799999952316284
+      ],
+      "intensity": 0.16249999403953552,
+      "glassTransmission": 0.25,
+      "shadowMapSize": 2048
+    }
+  },
+  "views": {
+    "island": {
+      "position": [
+        1.55,
+        1.65,
+        1.65
+      ],
+      "target": [
+        0,
+        0.83,
+        -0.4
+      ]
+    },
+    "range": {
+      "position": [
+        0.6,
+        1.4,
+        -0.3
+      ],
+      "target": [
+        -0.85,
+        1.4,
+        -2.4
+      ]
+    },
+    "reverse": {
+      "position": [
+        -1.35,
+        1.75,
+        -1.9
+      ],
+      "target": [
+        0.3,
+        1.0,
+        1.4
+      ]
+    },
+    "marble": {
+      "position": [
+        0.95,
+        1.1,
+        1.0
+      ],
+      "target": [
+        0,
+        0.65,
+        0.3
+      ]
+    }
+  },
+  "lightmaps": [
+    {
+      "id": "architecture",
+      "url": "/assets/interior/lightmap-architecture.exr",
+      "intensity": 3.141592653589793
+    },
+    {
+      "id": "furniture",
+      "url": "/assets/interior/lightmap-furniture.exr",
+      "intensity": 3.141592653589793
+    },
+    {
+      "id": "details",
+      "url": "/assets/interior/lightmap-details.exr",
+      "intensity": 3.141592653589793
+    },
+    {
+      "id": "garden",
+      "url": "/assets/interior/lightmap-garden.exr",
+      "intensity": 3.141592653589793
+    }
+  ],
+  "variants": [],
+  "toneMapping": "neutral",
+  "exposure": 1,
+  "stats": {
+    "meshes": 518,
+    "triangles": 57340,
+    "components": 19,
+    "lightmapAtlases": 4
+  },
+  "portability": "GLB portable statique avec éclairage intégré. Le viewer conserve les matériaux PBR et un éclairage indirect précalculé. Le fichier Blender conserve les objets et les matériaux éditables.",
+  "sourceLimit": "Reconstruction interprétée depuis une seule image. Dimensions, surfaces cachées et extérieur estimés, sans relevé métrique."
+}

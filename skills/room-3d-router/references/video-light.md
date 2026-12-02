@@ -1,0 +1,12 @@
+# Lightweight video reconstruction
+
+1. Run router `prepare`. Read hashes, requested seek times and discarded-frame notes; open the retained images. Initial extraction spans the clip with at most 12 frames and at most 2 requested samples/second. It does not recover camera poses. Inspect source changes, motion blur, overlap and whether several rooms/shots appear. Save selection reasons and any extra timestamps needed; retain the original video and complementary photos.
+2. Read the installed img2-interior skill and mandatory photo guides. Pick one sharp representative image as the primary source and retain the other views as supplementary observations. Initialize img2 inside the new project with this extracted frame. Label its provenance as a video frame, with source SHA and requested timestamp. Do not pretend that multiple frames have been passed into a neural photogrammetry pipeline.
+3. Observe room planes, doors/windows, furniture and likely camera relationships. Author `analysis/observations.json` containing visible evidence, unknown surfaces, estimates, compatible/unused references and scale basis. Use additional references to resolve ambiguity. No measured accuracy is implied.
+4. Write a scene-specific Blender Python builder and specification. Use installed img2 authoring helpers, primitives or compatible licensed assets. Create actual wall segments surrounding apertures, floor, ceiling, doors, windows and furniture as distinct objects. The generic studio fixture is only an installation test; never deliver it as the user's room.
+5. Render source, lateral and reverse views on CPU with a small initial budget. Open each render and compare it to selected reference frames. Correct framing and geometry before polishing materials/light. Reuse valid cached assets, and invalidate bakes/exports when their dependencies change.
+6. Follow img2's native/runtime/portable export loop and use its existing Three.js viewer. Keep all runtime sidecars, source code and provenance. Run the delivery checks and official gates for this authored workflow.
+
+Tell the user: « Reconstruction approximative à partir d’images extraites ; les dimensions et surfaces cachées sont estimées. Aucune récupération géométrique AHa-3D n’a été exécutée. »
+
+If native authoring cannot run, preserve intake and scripts but explicitly report the missing dependency. Extracted frames or a flat image viewer are not the requested result.

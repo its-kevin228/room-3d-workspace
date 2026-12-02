@@ -1,0 +1,6 @@
+interface:
+  display_name: "Reconstruction 3D de pièces"
+  short_description: "Route photos et vidéos vers une scène 3D éditable"
+  default_prompt: "Utilise $room-3d-router pour reconstruire la pièce à partir des fichiers joints et livrer Blender, GLB et un visualiseur vérifié."
+policy:
+  allow_implicit_invocation: true

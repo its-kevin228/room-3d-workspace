@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "sourceKind": "photo",
+  "authorization": "User supplied this image and explicitly requested local editable 3D reconstruction; no publication or external upload authorised.",
+  "scale": {
+    "unit": "m",
+    "basis": "authored-estimate",
+    "note": "Scale estimated from 0.92 m countertop prior and cabinet modules; no physical measurements."
+  },
+  "components": [
+    "room-shell",
+    "floor",
+    "ceiling",
+    "windows",
+    "base-cabinets",
+    "upper-cabinets",
+    "pantry",
+    "island",
+    "sinks",
+    "faucets",
+    "range",
+    "hood",
+    "stools",
+    "pendant",
+    "lighting",
+    "accessories",
+    "plants",
+    "exterior"
+  ],
+  "unknowns": [
+    "No measured dimensions or floor plan supplied.",
+    "Single reference: rear of island, entry wall and cabinet interiors are inferred.",
+    "Image may be a visualisation; original photographic provenance is not established.",
+    "Exterior buildings and foliage are approximate volumes, not a surveyed setting."
+  ],
+  "interactionRequired": true
+}

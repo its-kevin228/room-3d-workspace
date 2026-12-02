@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "materials": [
+    {
+      "name": "Stone.Calacatta__furniture",
+      "requireBaseColorTexture": true,
+      "requireRoughnessTexture": true,
+      "maxMetallicFactor": 0,
+      "texCoord": 0
+    },
+    {
+      "name": "Stone.GreyTile__architecture",
+      "requireBaseColorTexture": true,
+      "requireRoughnessTexture": true,
+      "maxMetallicFactor": 0,
+      "texCoord": 0
+    },
+    {
+      "name": "Lacquer.WarmWhite__furniture",
+      "minRoughnessFactor": 0.25,
+      "maxMetallicFactor": 0
+    },
+    {
+      "name": "Lacquer.SoftGrey__furniture",
+      "minRoughnessFactor": 0.25,
+      "maxMetallicFactor": 0
+    },
+    {
+      "name": "Leather.Cognac__furniture",
+      "minRoughnessFactor": 0.35,
+      "maxMetallicFactor": 0
+    }
+  ]
+}

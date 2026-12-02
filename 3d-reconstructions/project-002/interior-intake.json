@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "sourceKind": "synthetic-design-reference",
+  "authorization": "Image fournie par utilisateur pour transformation locale en salle de concert éditable. Surface et hypothèse 40 x 25 m autorisées. Aucune publication.",
+  "scale": {
+    "unit": "m",
+    "basis": "authored-estimate",
+    "note": "1000 m² fournis ; 40 x 25 m approuvés comme hypothèse ; hauteur estimée."
+  },
+  "components": [
+    "room-shell",
+    "floor",
+    "ceiling",
+    "windows",
+    "stage",
+    "seating",
+    "truss",
+    "lighting",
+    "sound",
+    "instruments",
+    "curtains",
+    "doors",
+    "control-desk"
+  ],
+  "unknowns": [
+    "Surface 1000 m² fournie par utilisateur ; rectangle 40 x 25 m explicitement accepté.",
+    "Hauteur 6.5 m supposée, non mesurée.",
+    "La photo sert de référence esthétique pour murs blancs, parquet clair et fenêtres à gauche, pas de relevé du volume de 1000 m².",
+    "Entrées, podium, éclairage et fauteuils sont des choix de conception.",
+    "Implantation visuelle proposée, pas une jauge autorisée ni une étude acoustique ou un plan de sécurité validé."
+  ],
+  "interactionRequired": true
+}

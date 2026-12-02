@@ -1,0 +1,1 @@
+{"schemaVersion":1,"materials":[{"name":"Parquet.Blond__architecture","requireBaseColorTexture":true,"requireRoughnessTexture":true,"requireNormalTexture":true,"maxMetallicFactor":0,"texCoord":0},{"name":"Fabric.Burgundy__details","minRoughnessFactor":0.7,"maxMetallicFactor":0},{"name":"Stage.BlackWood__furniture","minRoughnessFactor":0.6,"maxMetallicFactor":0}]}

@@ -1,0 +1,10 @@
+* text=auto
+*.sh text eol=lf
+*.py text eol=lf
+*.mjs text eol=lf
+*.glb binary
+*.blend binary
+*.exr binary
+*.png binary
+*.jpg binary
+*.jpeg binary

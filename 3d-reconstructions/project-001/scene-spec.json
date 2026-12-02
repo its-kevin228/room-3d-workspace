@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "title": "Cuisine · marbre & lumière",
+  "source": "public/assets/reference.jpg",
+  "sourceKind": "photo",
+  "sourceViewLimit": "Reconstruction interprétée depuis une seule image. Dimensions, surfaces cachées et extérieur estimés, sans relevé métrique.",
+  "portability": "GLB portable statique avec éclairage intégré. Le viewer conserve les matériaux PBR et un éclairage indirect précalculé. Le fichier Blender conserve les objets et les matériaux éditables.",
+  "authoring": {
+    "sceneBuilder": "build_scene.py",
+    "sourceImageSize": [
+      1205,
+      860
+    ],
+    "room": {
+      "x": [
+        -2.4,
+        2.4
+      ],
+      "y": [
+        -4.2,
+        2.8
+      ],
+      "height": 2.72
+    },
+    "cameraEstimate": {
+      "position": [
+        0,
+        -3.65,
+        1.26
+      ],
+      "target": [
+        0,
+        2.75,
+        1.31
+      ],
+      "lensMm": 30,
+      "sensorWidthMm": 36
+    },
+    "probePosition": [
+      0,
+      -1.5,
+      1.6
+    ],
+    "inspectionViews": {
+      "island": {
+        "position": [
+          1.55,
+          -1.65,
+          1.65
+        ],
+        "target": [
+          0,
+          0.4,
+          0.83
+        ]
+      },
+      "range": {
+        "position": [
+          0.6,
+          0.3,
+          1.4
+        ],
+        "target": [
+          -0.85,
+          2.4,
+          1.4
+        ]
+      },
+      "reverse": {
+        "position": [
+          -1.35,
+          1.9,
+          1.75
+        ],
+        "target": [
+          0.3,
+          -1.4,
+          1.0
+        ]
+      },
+      "marble": {
+        "position": [
+          0.95,
+          -1.0,
+          1.1
+        ],
+        "target": [
+          0,
+          -0.3,
+          0.65
+        ]
+      }
+    }
+  },
+  "runtime": {
+    "background": null,
+    "backgroundIntensity": 1,
+    "variants": [],
+    "glassTransmission": 0.25
+  },
+  "assumptions": [
+    "No measured dimensions or floor plan supplied.",
+    "Single reference: rear of island, entry wall and cabinet interiors are inferred.",
+    "Image may be a visualisation; original photographic provenance is not established.",
+    "Exterior buildings and foliage are approximate volumes, not a surveyed setting.",
+    "Estimated room 4.8 x 7.0 x 2.72 m; island 0.96 x 2.10 x 0.93 m.",
+    "Eye height estimated at 1.28 m; source camera calibrated visually.",
+    "Four walls are authored; unseen entrance is an assumed opening.",
+    "Cabinet doors and drawers are distinct editable meshes, not interactive hinges.",
+    "All geometry and texture maps are procedural; no photograph mapped onto furniture."
+  ]
+}

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Explorez la salle de concert en 3D, comparez la référence et téléchargez la scène éditable." />
+    <title>Concert · 1 000 m²</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#study">Accéder à la vue 3D</a>
+    <header class="page-header">
+      <a class="site-name" href="/">Concert · 1 000 m²</a>
+    </header>
+    <main>
+      <div class="intro">
+        <h1 id="scene-title">Une salle pour <em>la musique.</em></h1>
+        <p>40 × 25 m · 480 sièges · podium de 14 × 6 m.<br />Explorez l’implantation et téléchargez la scène éditable.</p>
+      </div>
+      <div class="study-layout">
+        <section id="study" class="study" aria-label="Visualiseur de la salle de concert" tabindex="-1">
+          <div class="viewer-toolbar">
+            <div class="mode-switch" role="group" aria-label="Affichage">
+              <button id="mode-3d" type="button" aria-pressed="true" disabled>Pièce 3D</button>
+              <button id="mode-source" type="button" aria-pressed="false" disabled>Image d’origine</button>
+            </div>
+            <span id="view-label" class="viewer-kind">3D · salle aménagée</span>
+          </div>
+          <div id="viewport" class="viewport" aria-busy="true">
+            <div id="canvas-host" class="canvas-host"></div>
+            <figure id="source-panel" class="source-panel" hidden>
+              <img id="source-view" alt="Image de référence" />
+              <figcaption id="source-caption">Image de référence fournie</figcaption>
+            </figure>
+            <div id="viewer-message" class="viewer-message">
+              <p id="message-title">Ouverture de la pièce</p>
+              <p id="message-detail">Chargement de la géométrie, des matériaux et de la lumière.</p>
+              <button id="retry-load" class="retry-button" type="button" hidden>Réessayer</button>
+            </div>
+          </div>
+          <div class="load-line" role="status" aria-live="polite" aria-atomic="true">
+            <span id="load-status">Chargement de la scène…</span>
+            <progress id="load-progress" aria-label="Progression du chargement"></progress>
+          </div>
+          <div class="viewer-controls">
+            <div id="camera-actions" class="camera-actions" role="group" aria-label="Points de vue"></div>
+            <button id="wireframe" type="button" aria-pressed="false" disabled>Filaire</button>
+            <button id="reset" type="button" disabled>Réinitialiser</button>
+          </div>
+          <fieldset id="curtain-controls" class="curtain-controls" aria-describedby="curtain-hint" hidden>
+            <legend>Curtains</legend>
+            <div class="curtain-slider">
+              <div class="curtain-slider-label"><label for="curtain-amount">Coverage</label><output id="curtain-percent" for="curtain-amount">0%</output></div>
+              <input id="curtain-amount" type="range" min="0" max="100" value="0" step="1" disabled />
+            </div>
+            <div class="curtain-actions">
+              <button id="curtain-open" type="button" disabled>Open curtains</button>
+              <button id="curtain-close" type="button" disabled>Close curtains</button>
+              <button id="curtain-wind" type="button" aria-pressed="true" disabled>Gentle breeze</button>
+            </div>
+            <p id="curtain-hint">Grab a point on the fabric and drag along the window. Neighbouring cloth follows; release to settle and gently sway.</p>
+          </fieldset>
+          <div id="finish-controls" class="finish-row" hidden>
+            <div class="finish-heading"><span>Material finish</span><strong id="finish-label">Waiting for materials</strong></div>
+            <div id="finish-swatches" class="finish-swatches" role="group" aria-label="Material finishes"></div>
+          </div>
+          <p id="interaction-hint" class="interaction-hint">Glissez pour tourner, utilisez la molette pour zoomer et le bouton droit pour déplacer la vue. Au clavier : flèches, + / − et Début.</p>
+        </section>
+        <aside class="story" aria-label="Référence et reconstruction">
+          <h2>De la salle vide<br />au concert.</h2>
+          <figure class="source-figure">
+            <a id="source-link" target="_blank" rel="noopener" aria-label="Ouvrir la référence en taille réelle (nouvel onglet)">
+              <img id="source-thumbnail" alt="Image de référence" />
+            </a>
+            <figcaption id="thumbnail-caption">Image fournie. Ouvrez-la pour comparer les détails.</figcaption>
+          </figure>
+          <p>Les murs blancs, le parquet et les fenêtres à gauche reprennent la référence. La salle de 40 × 25 m accueille ici 480 chaises, un podium et des équipements de scène. Implantation de conception, capacité non homologuée.</p>
+          <section class="representation" aria-labelledby="representation-title">
+            <h3 id="representation-title">Une scène éditable</h3>
+            <p id="representation-detail">Objets et matériaux sont modifiables dans le fichier Blender. Le visualiseur utilise une lumière indirecte précalculée.</p>
+          </section>
+          <section class="downloads" aria-labelledby="download-title">
+            <h3 id="download-title">Télécharger les fichiers</h3>
+            <a class="download-link" href="/assets/plan-implantation.svg" download>Plan d’implantation · SVG</a>
+            <p>480 chaises représentées, cotes de conception et circulations.</p>
+            <a id="download-glb" class="download-link" aria-disabled="true" tabindex="-1" download>Modèle 3D · GLB</a>
+            <p>Modèle autonome, avec les textures et la lumière intégrées. Son apparence reste statique.</p>
+            <a id="download-blend" class="download-link" aria-disabled="true" tabindex="-1" download>Projet éditable · Blender</a>
+            <p>Objets, matériaux, caméras et éclairage conservés pour modifier la salle dans Blender.</p>
+          </section>
+          <p id="resource-credit" class="asset-credit" hidden>Powered by <a href="https://polyhaven.com/" target="_blank" rel="noopener">Poly Haven</a> · CC0 assets.</p>
+        </aside>
+      </div>
+    </main>
+    <footer class="page-footer"><span>Surface donnée : 1 000 m² · rectangle 40 × 25 m accepté · hauteur estimée · proposition d’aménagement.</span></footer>
+    <noscript><p class="noscript">Activez JavaScript pour explorer la pièce en 3D.</p></noscript>
+    <script type="module" src="/src/interior.js"></script>
+  </body>
+</html>

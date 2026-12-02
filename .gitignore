@@ -1,0 +1,42 @@
+# Machine-local environments, credentials, caches and canceled audio work
+.venv*/
+.cache/
+.agents/
+.codex/
+.aws/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+__pycache__/
+*.py[cod]
+node_modules
+dist/
+.img2/
+transcriptions/
+config/aha-static.json
+reports/
+INSTALLATION_REPORT.md
+# External tools are installed separately; retain their dependency manifests.
+tools/*
+!tools/img2-cli/
+!tools/browser-check/
+tools/img2-cli/*
+!tools/img2-cli/package.json
+!tools/img2-cli/package-lock.json
+tools/browser-check/*
+!tools/browser-check/package.json
+!tools/browser-check/package-lock.json
+validation/
+# Only reviewed examples; future private reconstructions stay local.
+3d-reconstructions/*
+!3d-reconstructions/project-001/
+!3d-reconstructions/project-002/
+3d-reconstructions/project-00[12]/input/
+3d-reconstructions/project-00[12]/analysis/
+3d-reconstructions/project-00[12]/blender/
+3d-reconstructions/project-00[12]/exports/
+3d-reconstructions/project-00[12]/viewer/
+*.log
+*.blend1

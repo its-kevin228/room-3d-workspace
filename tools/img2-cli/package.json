@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@img2threejs/img2": "^0.4.0"
+  }
+}
